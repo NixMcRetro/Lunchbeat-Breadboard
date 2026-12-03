@@ -1,5 +1,5 @@
 
-lunchbeat - 1bit groovebox
+Lunchbeat - 1-Bit Groovebox
 =======================
 by Jan Cumpelik (jan@buranelectrix.com)
 
