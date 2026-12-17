@@ -30,6 +30,6 @@ This fork preserves Jan Cumpelik's original Lunchbeat breadboard design and firm
 - [PCB edition preserved separately](https://github.com/NixMcRetro/Lunchbeat-PCB)
 - [Breadboard hardware](lunchbeat-hard/) and [original firmware](lunchbeat-soft/)
 
-The original author identifies the firmware as GPL 3.0 and the PCB layout and schematics as CC BY-SA 3.0. See the [GPL 3.0 text](https://www.gnu.org/licenses/gpl-3.0.html) and [CC BY-SA 3.0 legal code](https://creativecommons.org/licenses/by-sa/3.0/legalcode). These references record the existing licence statement; they do not change its terms or assert new rights.
+The original author identifies the firmware as GPL 3.0 and the PCB layout and schematics as CC BY-SA 3.0. See the [GPL 3.0 text](lunchbeat-soft/COPYING) and [CC BY-SA 3.0 legal code](https://creativecommons.org/licenses/by-sa/3.0/legalcode). These references record the existing licence statement; they do not change its terms or assert new rights.
 
 This is a preservation fork, not a new hardware revision. Compatibility with current toolchains has not been tested.
